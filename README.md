@@ -1,5 +1,7 @@
 # Reel Chill
 
+## By Michael Deas, Nick helped a lil
+
 A multiplayer idle fishing game. Up to 10 players share a boat, cast their lines,
 and type to reel fish in when they bite. Your friend's single-player build, now
 running on a Rust server that decides every catch and saves everyone's progress.
